@@ -11,7 +11,7 @@ locals {
   moretags = merge(
     var.tags,
     {
-      aws_current_region = data.aws_region.current.name,
+      aws_current_region = data.aws_region.current.region,
       Project            = "tflab-with-modules"
     }
   )
