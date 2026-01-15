@@ -21,3 +21,11 @@ The `version` argument in provider configurations is deprecated, and Terraform w
 
 - [Multiple provider versions with Terraform](https://stackoverflow.com/questions/61774501/multiple-provider-versions-with-terraform) \
   Download plugin zip, rename aws plugin to aws6, and use it as aws6, serve it using [private provider registry](https://hugomartins.io/essays/2021/01/build-a-terraform-private-registry/)
+
+
+## Problem
+Big diff due to 3 things:
+
+- aws_region data block has deprecated the name attribute in favour of region - [doc](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/data-sources/region#argument-reference)
+- Terraform has automatically added the trigger_all attribute to all codepipeline resources to list the triggers - [doc](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/codepipeline#attribute-reference)
+- In Terraform 6, the region attribute is automatically added to all resources [doc1](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/guides/version-6-upgrade#enhanced-region-support [doc2](https://www.hashicorp.com/en/blog/terraform-aws-provider-6-0-now-generally-available)
