@@ -20,4 +20,4 @@ The `version` argument in provider configurations is deprecated, and Terraform w
 *Best hack?*
 
 - [Multiple provider versions with Terraform](https://stackoverflow.com/questions/61774501/multiple-provider-versions-with-terraform) \
-  Download plugin zip, rename aws plugin to aws6, and use it as aws6
+  Download plugin zip, rename aws plugin to aws6, and use it as aws6, serve it using [private provider registry](https://hugomartins.io/essays/2021/01/build-a-terraform-private-registry/)
