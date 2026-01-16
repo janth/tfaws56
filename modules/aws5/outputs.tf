@@ -15,7 +15,7 @@ output "bucket_domain_name" {
 
 output "bucket_region" {
   description = "AWS region of the bucket"
-  value       = data.aws_region.current.name
+  value       = data.aws_region.current.region
 }
 
 output "bucket_tags" {
@@ -25,5 +25,5 @@ output "bucket_tags" {
 
 output "data_region_name" {
   description = "Current AWS region name from data source data.aws_region.current"
-  value       = data.aws_region.current.name
+  value       = data.aws_region.current.region
 }
